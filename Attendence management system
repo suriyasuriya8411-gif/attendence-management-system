@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Attendance Management System</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+       body{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    background: url("ooop.jpeg") no-repeat center center fixed;
+    background-size: cover;
+}
+
+
+        @keyframes gradientBG {
+            0%{background-position:0% 50%;}
+            50%{background-position:100% 50%;}
+            100%{background-position:0% 50%;}
+        }
+
+        header{
+            background: rgba(0,0,0,0.6);
+            color:white;
+            padding:20px;
+            text-align:center;
+            backdrop-filter: blur(10px);
+        }
+
+        nav{
+            background: rgba(0,0,0,0.5);
+            text-align:center;
+            padding:12px;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 20px;
+            font-weight:500;
+        }
+
+        nav a:hover{
+            color:#00f7ff;
+        }
+
+        .container{
+            margin:auto;
+            text-align:center;
+            padding:50px;
+            background: rgba(255,255,255,0.15);
+            border-radius:20px;
+            backdrop-filter: blur(15px);
+            box-shadow:0 15px 35px rgba(0,0,0,0.3);
+        }
+
+        .container h2{
+            font-size:32px;
+            color:white;
+            margin-bottom:15px;
+        }
+
+        .container p{
+            color:white;
+            margin-bottom:30px;
+        }
+
+        .btn{
+            display:inline-block;
+            padding:12px 30px;
+            margin:15px;
+            border-radius:30px;
+            text-decoration:none;
+            color:white;
+            background: linear-gradient(45deg,#00c6ff,#0072ff);
+            transition:0.3s;
+        }
+
+        .btn:hover{
+            transform:translateY(-5px);
+        }
+
+        footer{
+            background: rgba(0,0,0,0.6);
+            color:white;
+            text-align:center;
+            padding:12px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Attendance Management System</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="login.html">Login</a>
+    <a href="register.html">Register</a>
+    <a href="main.html">Faculty login </a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="container">
+    <h2>Welcome to Attendance Management System</h2>
+    <p>Manage student attendance efficiently and accurately with a modern smart system.</p>
+
+    <a href="login.html" class="btn">Login</a>
+    <a href="register.html" class="btn">Register</a>
+</div>
+
+<footer>
+    <p>© 2026 Attendance Management System | Designed for Project</p>
+</footer>
+
+</body>
+</html>
